@@ -40,3 +40,7 @@ Add an entry to `.claude-plugin/marketplace.json` pointing at the plugin's repo,
 ```sh
 claude plugin validate .
 ```
+
+---
+
+Made with [Claude Code](https://claude.com/claude-code) by buggypather.
