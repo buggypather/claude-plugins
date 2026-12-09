@@ -8,17 +8,17 @@
   },
   "plugins": [
     {
-      "name": "save-me-claude",
+      "name": "save-me-dude",
       "source": {
         "source": "github",
-        "repo": "buggypather/save-me-claude"
+        "repo": "buggypather/save-me-dude"
       },
       "description": "Saves every Claude Code conversation (and the commands Claude ran) to your own folder, one folder a day.",
       "author": {
         "name": "buggypather"
       },
-      "homepage": "https://github.com/buggypather/save-me-claude",
-      "repository": "https://github.com/buggypather/save-me-claude",
+      "homepage": "https://github.com/buggypather/save-me-dude",
+      "repository": "https://github.com/buggypather/save-me-dude",
       "license": "MIT",
       "category": "backup",
       "keywords": [
@@ -35,17 +35,17 @@
       ]
     },
     {
-      "name": "notify-me-claude",
+      "name": "notify-me-dude",
       "source": {
         "source": "github",
-        "repo": "buggypather/notify-me-claude"
+        "repo": "buggypather/notify-me-dude"
       },
       "description": "Desktop notifications when Claude Code starts working, needs your permission, replies while still working, or finishes.",
       "author": {
         "name": "buggypather"
       },
-      "homepage": "https://github.com/buggypather/notify-me-claude",
-      "repository": "https://github.com/buggypather/notify-me-claude",
+      "homepage": "https://github.com/buggypather/notify-me-dude",
+      "repository": "https://github.com/buggypather/notify-me-dude",
       "license": "MIT",
       "category": "notifications",
       "keywords": [
@@ -60,17 +60,17 @@
       ]
     },
     {
-      "name": "crash-me-claude",
+      "name": "crash-me-dude",
       "source": {
         "source": "github",
-        "repo": "buggypather/crash-me-claude"
+        "repo": "buggypather/crash-me-dude"
       },
       "description": "Collects Claude Code and IDE-extension crash and error reports on your computer, redacted, ready to save or send.",
       "author": {
         "name": "buggypather"
       },
-      "homepage": "https://github.com/buggypather/crash-me-claude",
-      "repository": "https://github.com/buggypather/crash-me-claude",
+      "homepage": "https://github.com/buggypather/crash-me-dude",
+      "repository": "https://github.com/buggypather/crash-me-dude",
       "license": "MIT",
       "category": "diagnostics",
       "keywords": [

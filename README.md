@@ -6,9 +6,9 @@ each plugin's own repo.
 
 | Plugin | What it does |
 | --- | --- |
-| [save-me-claude](https://github.com/buggypather/save-me-claude) | Saves every conversation, your requests and every command or file change Claude makes, to dated folders on your computer. |
-| [notify-me-claude](https://github.com/buggypather/notify-me-claude) | Desktop notifications when Claude starts working, needs your permission, replies while still working, or finishes. |
-| [crash-me-claude](https://github.com/buggypather/crash-me-claude) | Collects Claude Code and IDE-extension crash and error reports on your computer, redacted, ready to save or send. |
+| [save-me-dude](https://github.com/buggypather/save-me-dude) | Saves every conversation, your requests and every command or file change Claude makes, to dated folders on your computer. |
+| [notify-me-dude](https://github.com/buggypather/notify-me-dude) | Desktop notifications when Claude starts working, needs your permission, replies while still working, or finishes. |
+| [crash-me-dude](https://github.com/buggypather/crash-me-dude) | Collects Claude Code and IDE-extension crash and error reports on your computer, redacted, ready to save or send. |
 
 ## Install
 
@@ -16,16 +16,16 @@ Add this marketplace once, then install whichever plugins you want. In a termina
 
 ```sh
 claude plugin marketplace add buggypather/claude-plugins
-claude plugin install save-me-claude@buggypather
-claude plugin install notify-me-claude@buggypather
-claude plugin install crash-me-claude@buggypather
+claude plugin install save-me-dude@buggypather
+claude plugin install notify-me-dude@buggypather
+claude plugin install crash-me-dude@buggypather
 ```
 
 Or inside Claude Code, type `/plugin marketplace add buggypather/claude-plugins`, then `/plugin`
 to browse and install. (In the VS Code extension, use the terminal commands above.)
 
 Restart Claude Code after installing. To get updates: `claude plugin marketplace update buggypather`.
-To remove one: `claude plugin uninstall save-me-claude@buggypather`.
+To remove one: `claude plugin uninstall save-me-dude@buggypather`.
 
 ## Also by buggypather
 
