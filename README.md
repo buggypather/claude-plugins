@@ -29,7 +29,7 @@ To remove one: `claude plugin uninstall save-me-dude@buggypather`.
 
 ## Also by buggypather
 
-- [view-me-claude](https://github.com/buggypather/view-me-claude): a VS Code panel beside Claude Code
+- [view-me-claude](https://marketplace.visualstudio.com/items?itemName=buggypather.view-me-claude) (also on [GitHub](https://github.com/buggypather/view-me-claude)): a VS Code panel beside Claude Code
   showing your phones, running agents and builds, plan usage and the servers your agents started.
 - Everything else open-source: [open-buggy](https://github.com/buggypather/open-buggy).
 
